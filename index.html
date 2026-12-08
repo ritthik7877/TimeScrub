@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6ad74" />
+    <meta name="description" content="A little city street, from first light to last call. Scroll through a day in the neighborhood." />
+    <title>TimeScrub — A day on the block</title>
+  </head>
+  <body>
+    <div class="scroll-spacer" aria-hidden="true"></div>
+    <main class="experience" aria-label="An illustrated city street through the day">
+      <div class="sky-wash" aria-hidden="true"></div>
+      <div id="scene-root"></div>
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="TimeScrub home">time<span>scrub</span><i></i></a>
+        <p class="top-note">A LITTLE DAY ON THE BLOCK</p>
+        <div class="clock-card" aria-live="polite">
+          <span class="clock-icon" id="clock-icon" aria-hidden="true">☀</span>
+          <span class="clock-copy"><strong id="clock-time">05:00</strong><small id="clock-period">AM</small></span>
+        </div>
+      </header>
+      <div class="scene-caption" aria-live="polite">
+        <span class="caption-rule"></span>
+        <span id="phase-label">First light</span>
+        <span class="caption-rule"></span>
+      </div>
+      <div class="scene-footer">
+        <p class="scroll-hint"><span class="mouse-icon"><i></i></span><span>SCROLL TO WANDER</span></p>
+        <p class="location-tag">SOMEWHERE, EVERYWHERE <span>·</span> <b>24 HOURS</b></p>
+      </div>
+      <div class="scrubber" id="scrubber">
+        <button class="scrubber-handle" id="scrubber-handle" type="button" aria-label="Set time of day" aria-valuemin="0" aria-valuemax="1439" aria-valuenow="300" role="slider" tabindex="0">
+          <span class="handle-sun" aria-hidden="true"></span>
+        </button>
+        <div class="scrubber-track" aria-hidden="true"><span class="track-fill" id="track-fill"></span></div>
+        <div class="scrubber-labels" aria-hidden="true"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></div>
+      </div>
+      <p class="keyboard-hint">← → &nbsp; STEP THROUGH THE DAY</p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
